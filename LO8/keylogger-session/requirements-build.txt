@@ -1,4 +1,0 @@
-# Verified against the official PyPI project pages on 2026-12-09.
-# These direct pins are not a complete, hash-locked transitive dependency set.
--e .
-PyInstaller==6.22.3
